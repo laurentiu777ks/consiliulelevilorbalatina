@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro-MD">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noutăți | Consiliul Elevilor BALATINA</title>
+  <meta name="description" content="Articole, felicitări, anunțuri și activități ale Consiliului Elevilor BALATINA.">
+  <link rel="canonical" href="https://consiliulelevilorbalatina.netlify.app/noutati/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Noutăți | Consiliul Elevilor BALATINA">
+  <meta property="og:description" content="Articole, felicitări, anunțuri și activități ale Consiliului Elevilor BALATINA.">
+  <meta property="og:url" content="https://consiliulelevilorbalatina.netlify.app/noutati/">
+  <meta property="og:image" content="https://consiliulelevilorbalatina.netlify.app/logo-transparent.png">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/noutati/noutati.css">
+  <script defer src="/site.js"></script>
+</head>
+<body class="news-page">
+  <header id="top-bar">
+    <a class="brand" href="/#acasa">
+      <img src="/logo-transparent.png" width="42" height="42" alt="">
+      <span>BALATINA</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Deschide meniul" aria-controls="mainNav" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Meniu principal">
+      <a href="/#acasa">Acasă</a>
+      <a href="/#despre">Despre noi</a>
+      <a href="/#activitati">Activități</a>
+      <a href="/noutati/" aria-current="page">Noutăți</a>
+      <a href="/#echipa">Echipa</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="news-main">
+    <div class="news-intro">
+      <h1>Noutăți</h1>
+      <p>Articole, felicitări, anunțuri și activități ale Consiliului Elevilor BALATINA.</p>
+    </div>
+
+    <div class="news-list">
+      <!-- Adaugă noutățile în ordinea publicării, cu cele mai recente primele. Pentru fiecare articol, folosește clasa „news-article”, un ID unic pe h2, o descriere scurtă în data-summary și, dacă este disponibilă, o imagine în „news-cover”. Pagina principală preia primele trei articole. -->
+      <article class="news-article news-article--featured" aria-labelledby="bun-venit-2027" data-summary="Consiliul Elevilor BALATINA întâmpină anul 2027 cu un mesaj de încurajare și urări pentru toți elevii.">
+        <div class="news-cover">
+          <span class="news-spark news-spark--top" aria-hidden="true"></span>
+          <span class="news-spark news-spark--bottom" aria-hidden="true"></span>
+          <img src="/logo-transparent.png" width="600" height="600" alt="Sigla Consiliului Elevilor BALATINA">
+          <span class="news-cover-year" aria-hidden="true">2027</span>
+        </div>
+        <div class="news-message">
+          <p class="news-category">Felicitare</p>
+          <h2 id="bun-venit-2027">La mulți ani! Bun venit, 2027!</h2>
+          <div class="news-text">
+            <p><strong>Dragi elevi,</strong></p>
+            <p>Anul Nou este un nou început, o nouă șansă de a visa, de a învăța, de a crește și de a fi mai buni.</p>
+            <p>Vă dorim ca 2027 să vă aducă sănătate, bucurie, realizări frumoase, oameni alături și multă motivație pentru a vă atinge toate obiectivele!</p>
+            <p>Să aveți un an plin de oportunități, de reușite și de momente frumoase alături de cei dragi!</p>
+            <p class="news-signature">Cu drag,<br><strong>Consiliul Elevilor BALATINA</strong></p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Consiliul Elevilor BALATINA. Toate drepturile rezervate.
+  </footer>
+</body>
+</html>
